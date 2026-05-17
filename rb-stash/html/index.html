@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stash</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="hidden">
+    <div class="panel">
+      <div class="header">
+        <div class="title" id="title">Stash</div>
+        <div class="subtitle" id="subtitle">Ange lösenord</div>
+      </div>
+
+      <div class="body">
+        <input id="password" type="password" placeholder="Lösenord" autocomplete="off" />
+        <div class="hint" id="hint"></div>
+      </div>
+
+      <div class="actions">
+        <button id="cancel" class="btn secondary">Avbryt</button>
+        <button id="submit" class="btn primary">Bekräfta</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
